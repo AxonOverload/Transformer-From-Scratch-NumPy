@@ -9,7 +9,7 @@ The goal of this project was to understand how Transformers work internally by i
 - Token embeddings and positional encoding
 - Scaled dot-product self-attention
 - Multi-head attention
-- - Causal masking
+- Causal masking
 - Layer normalization
 - Residual connections
 - Feed-forward network
@@ -66,6 +66,6 @@ The model successfully completed training on a tiny batch
 - Final loss: 0.0148
 
 #### Example prediction:
-input context: Hello
-target: beautiful world
-prediction: beautiful world
+- input context: Hello
+- target: beautiful world
+- prediction: beautiful world
