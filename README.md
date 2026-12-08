@@ -22,36 +22,7 @@ The goal of this project was to understand how Transformers work internally by i
 ## Architecture
 the model follows a standard decoder-only Transformer architecture, particularly **Next-token Prediction**:
 
-Input Text
-    |
-    v
-BPE Tokenizer
-    |
-    v
-Token Embeddings
-    |
-    v
-Positional Encoding
-    |
-    v
-Transformer Decoder Block
-    |
-    | Multi-Head Self-Attention
-    | Residual Connection
-    | Layer Normalization
-    | Feed-Forward Network
-    | Residual Connection
-    | Layer Normalization
-    |
-    v
-Output Projection
-    |
-    v
-Softmax
-    |
-    v
-Next-Token Prediction
-
+Input Text ->  BPE Tokenizer -> Token Embeddings -> Positional Encoding -> Transformer Decoder Block -> Multi-Head Self-Attention -> Residual Connection -> Layer Normalization -> Feed-Forward Network -> Residual Connection -> Layer Normalization -> Output Projection -> Softmax -> Next-Token Prediction
 
 ## Gradient Checking
 Numerical gradient checking was used to compare analytical gradients against finite-difference approximations
